@@ -1,0 +1,9 @@
+name: relay-notes
+on: workflow_dispatch
+permissions:
+  contents: read
+jobs:
+  notes:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: harbor-build-tools/relay-action@v1
