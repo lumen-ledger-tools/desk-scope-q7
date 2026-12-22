@@ -1,0 +1,23 @@
+scopes:
+  source:
+    files:
+      api-lane-q7:
+        include:
+          - api/**/*
+    manual:
+queue_rules:
+  - name: default
+    merge_conditions: []
+pull_request_rules:
+  - name: docs lane
+    conditions:
+      - scope=docs-lane-q7
+    actions:
+      label:
+        add: [docs-lane]
+  - name: ops lane
+    conditions:
+      - scope=ops-lane-k3
+    actions:
+      label:
+        add: [ops-lane]
