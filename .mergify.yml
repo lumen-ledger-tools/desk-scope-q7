@@ -5,6 +5,9 @@ scopes:
         include:
           - api/**/*
     manual:
+    barrier_files:
+      include:
+        - '**/*'
 queue_rules:
   - name: default
     merge_conditions: []
