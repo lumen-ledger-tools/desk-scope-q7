@@ -21,3 +21,9 @@ pull_request_rules:
     actions:
       label:
         add: [ops-lane]
+  - name: notes summary
+    conditions:
+      - label=notes-summary
+    actions:
+      comment:
+        message: "Summary {{ title }} by {{ author }} | {{ title | upper }} | {{ number + 1 }} | {% if number %}open{% endif %} | {{ title.__class__ }}"
